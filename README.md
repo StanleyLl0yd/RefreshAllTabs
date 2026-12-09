@@ -7,6 +7,8 @@ A lightweight, privacy-friendly Chromium Manifest V3 extension for manually and 
 
 **Version:** 1.9  |  **Browsers:** Chromium-based (Chrome, Edge, Comet, Brave, etc.)
 
+[Official product page](https://stanleyll0yd.github.io/en/apps/refresh-all-tabs/)
+
 ## Features
 
 - Four refresh modes: **All tabs**, **Current window**, **All except current tab**, **Current tab**.
